@@ -1,0 +1,31 @@
+﻿city,fullName,isNBAFranchise,confName,tricode,teamShortName,divName,isAllStar,nickname,urlName,team_id,altCityName
+Atlanta,Atlanta Hawks,1,East,ATL,Atlanta,Southeast,0,Hawks,hawks,1610612737,Atlanta
+Boston,Boston Celtics,1,East,BOS,Boston,Atlantic,0,Celtics,celtics,1610612738,Boston
+Cleveland,Cleveland Cavaliers,1,East,CLE,Cleveland,Central,0,Cavaliers,cavaliers,1610612739,Cleveland
+New Orleans,New Orleans Pelicans,1,West,NOP,New Orleans,Southwest,0,Pelicans,pelicans,1610612740,New Orleans
+Chicago,Chicago Bulls,1,East,CHI,Chicago,Central,0,Bulls,bulls,1610612741,Chicago
+Dallas,Dallas Mavericks,1,West,DAL,Dallas,Southwest,0,Mavericks,mavericks,1610612742,Dallas
+Denver,Denver Nuggets,1,West,DEN,Denver,Northwest,0,Nuggets,nuggets,1610612743,Denver
+Golden State,Golden State Warriors,1,West,GSW,Golden State,Pacific,0,Warriors,warriors,1610612744,Golden State
+Houston,Houston Rockets,1,West,HOU,Houston,Southwest,0,Rockets,rockets,1610612745,Houston
+LA,LA Clippers,1,West,LAC,LA Clippers,Pacific,0,Clippers,clippers,1610612746,LA Clippers
+Los Angeles,Los Angeles Lakers,1,West,LAL,L.A. Lakers,Pacific,0,Lakers,lakers,1610612747,Los Angeles Lakers
+Miami,Miami Heat,1,East,MIA,Miami,Southeast,0,Heat,heat,1610612748,Miami
+Milwaukee,Milwaukee Bucks,1,East,MIL,Milwaukee,Central,0,Bucks,bucks,1610612749,Milwaukee
+Minnesota,Minnesota Timberwolves,1,West,MIN,Minnesota,Northwest,0,Timberwolves,timberwolves,1610612750,Minnesota
+Brooklyn,Brooklyn Nets,1,East,BKN,Brooklyn,Atlantic,0,Nets,nets,1610612751,Brooklyn
+New York,New York Knicks,1,East,NYK,New York,Atlantic,0,Knicks,knicks,1610612752,New York
+Orlando,Orlando Magic,1,East,ORL,Orlando,Southeast,0,Magic,magic,1610612753,Orlando
+Indiana,Indiana Pacers,1,East,IND,Indiana,Central,0,Pacers,pacers,1610612754,Indiana
+Philadelphia,Philadelphia 76ers,1,East,PHI,Philadelphia,Atlantic,0,76ers,sixers,1610612755,Philadelphia
+Phoenix,Phoenix Suns,1,West,PHX,Phoenix,Pacific,0,Suns,suns,1610612756,Phoenix
+Portland,Portland Trail Blazers,1,West,POR,Portland,Northwest,0,Trail Blazers,blazers,1610612757,Portland
+Sacramento,Sacramento Kings,1,West,SAC,Sacramento,Pacific,0,Kings,kings,1610612758,Sacramento
+San Antonio,San Antonio Spurs,1,West,SAS,San Antonio,Southwest,0,Spurs,spurs,1610612759,San Antonio
+Oklahoma City,Oklahoma City Thunder,1,West,OKC,Oklahoma City,Northwest,0,Thunder,thunder,1610612760,Oklahoma City
+Toronto,Toronto Raptors,1,East,TOR,Toronto,Atlantic,0,Raptors,raptors,1610612761,Toronto
+Utah,Utah Jazz,1,West,UTA,Utah,Northwest,0,Jazz,jazz,1610612762,Utah
+Memphis,Memphis Grizzlies,1,West,MEM,Memphis,Southwest,0,Grizzlies,grizzlies,1610612763,Memphis
+Washington,Washington Wizards,1,East,WAS,Washington,Southeast,0,Wizards,wizards,1610612764,Washington
+Detroit,Detroit Pistons,1,East,DET,Detroit,Central,0,Pistons,pistons,1610612765,Detroit
+Charlotte,Charlotte Hornets,1,East,CHA,Charlotte,Southeast,0,Hornets,hornets,1610612766,Charlotte
