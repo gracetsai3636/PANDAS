@@ -1,3 +1,5 @@
+# s1.py 統計各單位總營業
+
 import os
 import pandas as pd
 
