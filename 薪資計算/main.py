@@ -123,6 +123,23 @@ wb = create_result_sheet(
 )
 
 
+#================================
+# 6.5 重新排列Sheet
+#================================
+new_order = []
+
+for caregiver in caregivers:
+    raw_name = caregiver[:25] + "_raw"
+    result_name = caregiver[:25] + "_result"
+
+    if raw_name in wb.sheetnames:
+        new_order.append(wb[raw_name])
+
+    if result_name in wb.sheetnames:
+        new_order.append(wb[result_name])
+
+wb._sheets = new_order
+
 
 #================================
 # 7.套用薪資計算
